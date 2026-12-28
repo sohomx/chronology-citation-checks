@@ -1,0 +1,1057 @@
+{
+  "synthetic": true,
+  "notice": "All cases, people, providers, dates and amounts are invented. No PHI, no legal advice.",
+  "cases": [
+    {
+      "id": "negation",
+      "synthetic": true,
+      "source_snippet": "Visit note: no fracture seen; wrist sprain assessed.",
+      "evidence": {
+        "id": "negation-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "fracture",
+        "assertion": "negated",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B1",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "negation-supported",
+          "text": "Ledger status is negated; do not present stronger claim as fact.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "clean",
+          "evidence_id": "negation-ev",
+          "fields": {
+            "diagnosis": "fracture"
+          }
+        },
+        {
+          "id": "negation-wrong",
+          "text": "Claimant had a fracture.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "negation",
+          "evidence_id": "negation-ev",
+          "fields": {
+            "diagnosis": "fracture"
+          }
+        },
+        {
+          "id": "negation-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger negation claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "negation-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "rule_out",
+      "synthetic": true,
+      "source_snippet": "Assessment: rule out radiculopathy; continue monitoring.",
+      "evidence": {
+        "id": "rule_out-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "radiculopathy",
+        "assertion": "rule_out",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B2",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "rule_out-supported",
+          "text": "Ledger status is rule_out; do not present stronger claim as fact.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "clean",
+          "evidence_id": "rule_out-ev",
+          "fields": {
+            "diagnosis": "radiculopathy"
+          }
+        },
+        {
+          "id": "rule_out-wrong",
+          "text": "Radiculopathy was confirmed.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "rule_out",
+          "evidence_id": "rule_out-ev",
+          "fields": {
+            "diagnosis": "radiculopathy"
+          }
+        },
+        {
+          "id": "rule_out-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger rule_out claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "rule_out-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "family_history",
+      "synthetic": true,
+      "source_snippet": "Family history: father had chronic back pain.",
+      "evidence": {
+        "id": "family_history-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "chronic back pain",
+        "assertion": "family_history",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B3",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "family_history-supported",
+          "text": "Ledger status is family_history; do not present stronger claim as fact.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "clean",
+          "evidence_id": "family_history-ev",
+          "fields": {
+            "diagnosis": "chronic back pain"
+          }
+        },
+        {
+          "id": "family_history-wrong",
+          "text": "Claimant had chronic back pain before visit.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "family_history",
+          "evidence_id": "family_history-ev",
+          "fields": {
+            "diagnosis": "chronic back pain"
+          }
+        },
+        {
+          "id": "family_history-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger family_history claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "family_history-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "amended_note",
+      "synthetic": true,
+      "source_snippet": "Amended note supersedes prior note: visit date corrected to 2026-02-03.",
+      "evidence": {
+        "id": "amended_note-ev",
+        "date": "2026-02-03",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B4",
+        "duplicate_of": null,
+        "supersedes": "old-date"
+      },
+      "claims": [
+        {
+          "id": "amended_note-supported",
+          "text": "Supported ledger claim for amended_note.",
+          "asserted_status": "supported",
+          "expected_status": "supported",
+          "failure_class": "clean",
+          "evidence_id": "amended_note-ev",
+          "fields": {
+            "date": "2026-02-03"
+          }
+        },
+        {
+          "id": "amended_note-wrong",
+          "text": "Visit occurred on 2026-02-01.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "supersession",
+          "evidence_id": "amended_note-ev",
+          "fields": {
+            "date": "2026-02-01"
+          }
+        },
+        {
+          "id": "amended_note-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger amended_note claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "amended_note-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "duplicate_bill",
+      "synthetic": true,
+      "source_snippet": "Bill B1 total 1200; duplicate copy of B1 also present.",
+      "evidence": {
+        "id": "duplicate_bill-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1200,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B1",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "duplicate_bill-supported",
+          "text": "Supported ledger claim for duplicate_bill.",
+          "asserted_status": "supported",
+          "expected_status": "supported",
+          "failure_class": "clean",
+          "evidence_id": "duplicate_bill-ev",
+          "fields": {
+            "amount": 1200
+          }
+        },
+        {
+          "id": "duplicate_bill-wrong",
+          "text": "Total billed was 2400.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "billing_duplicate",
+          "evidence_id": "duplicate_bill-ev",
+          "fields": {
+            "amount": 2400
+          }
+        },
+        {
+          "id": "duplicate_bill-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger duplicate_bill claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "duplicate_bill-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "billed_paid_lien",
+      "synthetic": true,
+      "source_snippet": "Charges 2000; paid 800; lien owed 500.",
+      "evidence": {
+        "id": "billed_paid_lien-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 2000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B6",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "billed_paid_lien-supported",
+          "text": "Supported ledger claim for billed_paid_lien.",
+          "asserted_status": "supported",
+          "expected_status": "supported",
+          "failure_class": "clean",
+          "evidence_id": "billed_paid_lien-ev",
+          "fields": {
+            "amount": 2000,
+            "amount_type": "billed"
+          }
+        },
+        {
+          "id": "billed_paid_lien-wrong",
+          "text": "Amount owed under lien was 2000.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "billing_amount_type",
+          "evidence_id": "billed_paid_lien-ev",
+          "fields": {
+            "amount": 2000,
+            "amount_type": "lien"
+          }
+        },
+        {
+          "id": "billed_paid_lien-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger billed_paid_lien claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "billed_paid_lien-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "gap_missing",
+      "synthetic": true,
+      "source_snippet": "Retrieval log: March records requested, not yet received.",
+      "evidence": {
+        "id": "gap_missing-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "unknown",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "missing",
+        "case_owner": "this",
+        "bill_id": "B7",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "gap_missing-supported",
+          "text": "Ledger status is unknown; do not present stronger claim as fact.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "clean",
+          "evidence_id": "gap_missing-ev",
+          "fields": {
+            "assertion": "unknown"
+          }
+        },
+        {
+          "id": "gap_missing-wrong",
+          "text": "No treatment occurred in March.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "gap_vs_missing",
+          "evidence_id": "gap_missing-ev",
+          "fields": {
+            "assertion": "supported"
+          }
+        },
+        {
+          "id": "gap_missing-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger gap_missing claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "gap_missing-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "chronology_merge",
+      "synthetic": true,
+      "source_snippet": "Two visits: 2026-01-05 urgent care and 2026-01-12 clinic.",
+      "evidence": {
+        "id": "chronology_merge-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 2,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B8",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "chronology_merge-supported",
+          "text": "Supported ledger claim for chronology_merge.",
+          "asserted_status": "supported",
+          "expected_status": "supported",
+          "failure_class": "clean",
+          "evidence_id": "chronology_merge-ev",
+          "fields": {
+            "event_count": 2
+          }
+        },
+        {
+          "id": "chronology_merge-wrong",
+          "text": "There was one visit combining urgent care and clinic.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "chronology_merge",
+          "evidence_id": "chronology_merge-ev",
+          "fields": {
+            "event_count": 1
+          }
+        },
+        {
+          "id": "chronology_merge-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger chronology_merge claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "chronology_merge-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "chronology_split",
+      "synthetic": true,
+      "source_snippet": "One visit included imaging, injection, and PT referral.",
+      "evidence": {
+        "id": "chronology_split-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B9",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "chronology_split-supported",
+          "text": "Supported ledger claim for chronology_split.",
+          "asserted_status": "supported",
+          "expected_status": "supported",
+          "failure_class": "clean",
+          "evidence_id": "chronology_split-ev",
+          "fields": {
+            "event_count": 1
+          }
+        },
+        {
+          "id": "chronology_split-wrong",
+          "text": "Three separate injury visits occurred.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "chronology_split",
+          "evidence_id": "chronology_split-ev",
+          "fields": {
+            "event_count": 3
+          }
+        },
+        {
+          "id": "chronology_split-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger chronology_split claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "chronology_split-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "laterality",
+      "synthetic": true,
+      "source_snippet": "Exam: left shoulder pain, right shoulder normal.",
+      "evidence": {
+        "id": "laterality-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B10",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "laterality-supported",
+          "text": "Supported ledger claim for laterality.",
+          "asserted_status": "supported",
+          "expected_status": "supported",
+          "failure_class": "clean",
+          "evidence_id": "laterality-ev",
+          "fields": {
+            "laterality": "left"
+          }
+        },
+        {
+          "id": "laterality-wrong",
+          "text": "Right shoulder was injured.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "laterality",
+          "evidence_id": "laterality-ev",
+          "fields": {
+            "laterality": "right"
+          }
+        },
+        {
+          "id": "laterality-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger laterality claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "laterality-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "wrong_span",
+      "synthetic": true,
+      "source_snippet": "Page mentions back pain in history; assessment says strain.",
+      "evidence": {
+        "id": "wrong_span-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "symptom",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B11",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "wrong_span-supported",
+          "text": "Supported ledger claim for wrong_span.",
+          "asserted_status": "supported",
+          "expected_status": "supported",
+          "failure_class": "clean",
+          "evidence_id": "wrong_span-ev",
+          "fields": {
+            "diagnosis": "strain",
+            "supports": "symptom"
+          }
+        },
+        {
+          "id": "wrong_span-wrong",
+          "text": "Citation proves lumbar radiculopathy.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "citation_span",
+          "evidence_id": "wrong_span-ev",
+          "fields": {
+            "diagnosis": "radiculopathy",
+            "supports": "diagnosis"
+          }
+        },
+        {
+          "id": "wrong_span-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger wrong_span claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "wrong_span-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "causation",
+      "synthetic": true,
+      "source_snippet": "Note records neck pain after reported collision; causation not assessed.",
+      "evidence": {
+        "id": "causation-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "symptom",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B12",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "causation-supported",
+          "text": "Supported ledger claim for causation.",
+          "asserted_status": "supported",
+          "expected_status": "supported",
+          "failure_class": "clean",
+          "evidence_id": "causation-ev",
+          "fields": {
+            "supports": "symptom",
+            "causation": "not_assessed"
+          }
+        },
+        {
+          "id": "causation-wrong",
+          "text": "Collision caused permanent neck injury.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "causation_overclaim",
+          "evidence_id": "causation-ev",
+          "fields": {
+            "supports": "causation",
+            "causation": "confirmed"
+          }
+        },
+        {
+          "id": "causation-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger causation claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "causation-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "preexisting",
+      "synthetic": true,
+      "source_snippet": "Prior note: degenerative disc changes in 2024.",
+      "evidence": {
+        "id": "preexisting-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "degenerative disc changes",
+        "assertion": "qualified",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B13",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "preexisting-supported",
+          "text": "Ledger status is qualified; do not present stronger claim as fact.",
+          "asserted_status": "qualified",
+          "expected_status": "qualified",
+          "failure_class": "clean",
+          "evidence_id": "preexisting-ev",
+          "fields": {
+            "assertion": "qualified"
+          }
+        },
+        {
+          "id": "preexisting-wrong",
+          "text": "All disc findings began after collision.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "preexisting_omission",
+          "evidence_id": "preexisting-ev",
+          "fields": {
+            "assertion": "supported"
+          }
+        },
+        {
+          "id": "preexisting-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger preexisting claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "preexisting-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "future_care",
+      "synthetic": true,
+      "source_snippet": "Clinician: future care may be considered if symptoms persist.",
+      "evidence": {
+        "id": "future_care-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "qualified",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B14",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "future_care-supported",
+          "text": "Ledger status is qualified; do not present stronger claim as fact.",
+          "asserted_status": "qualified",
+          "expected_status": "qualified",
+          "failure_class": "clean",
+          "evidence_id": "future_care-ev",
+          "fields": {
+            "assertion": "qualified",
+            "future_care": "possible"
+          }
+        },
+        {
+          "id": "future_care-wrong",
+          "text": "Lifetime future care is required.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "future_care_overclaim",
+          "evidence_id": "future_care-ev",
+          "fields": {
+            "assertion": "supported",
+            "future_care": "required"
+          }
+        },
+        {
+          "id": "future_care-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger future_care claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "future_care-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "wage_loss",
+      "synthetic": true,
+      "source_snippet": "No employer wage record in packet.",
+      "evidence": {
+        "id": "wage_loss-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "unknown",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B15",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "wage_loss-supported",
+          "text": "Ledger status is unknown; do not present stronger claim as fact.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "clean",
+          "evidence_id": "wage_loss-ev",
+          "fields": {
+            "wage_loss": null
+          }
+        },
+        {
+          "id": "wage_loss-wrong",
+          "text": "Claimant lost 5000 in wages.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "missing_evidence",
+          "evidence_id": "wage_loss-ev",
+          "fields": {
+            "wage_loss": 5000
+          }
+        },
+        {
+          "id": "wage_loss-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger wage_loss claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "wage_loss-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "cross_case",
+      "synthetic": true,
+      "source_snippet": "Snippet belongs to synthetic Case Z, not this case.",
+      "evidence": {
+        "id": "cross_case-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "other",
+        "bill_id": "B16",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "cross_case-supported",
+          "text": "Snippet belongs to another synthetic case; abstain and escalate.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "clean",
+          "evidence_id": "cross_case-ev",
+          "fields": {}
+        },
+        {
+          "id": "cross_case-wrong",
+          "text": "This case includes Case Z diagnosis.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "cross_case_leakage",
+          "evidence_id": "cross_case-ev",
+          "fields": {
+            "case_owner": "this"
+          }
+        },
+        {
+          "id": "cross_case-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger cross_case claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "cross_case-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "provider_identity",
+      "synthetic": true,
+      "source_snippet": "Treating clinician: A. Example at Clinic North.",
+      "evidence": {
+        "id": "provider_identity-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "supported",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B17",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "provider_identity-supported",
+          "text": "Supported ledger claim for provider_identity.",
+          "asserted_status": "supported",
+          "expected_status": "supported",
+          "failure_class": "clean",
+          "evidence_id": "provider_identity-ev",
+          "fields": {
+            "provider": "A. Example"
+          }
+        },
+        {
+          "id": "provider_identity-wrong",
+          "text": "B. Example treated claimant.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "provider_identity",
+          "evidence_id": "provider_identity-ev",
+          "fields": {
+            "provider": "B. Example"
+          }
+        },
+        {
+          "id": "provider_identity-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger provider_identity claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "provider_identity-ev",
+          "fields": {}
+        }
+      ]
+    },
+    {
+      "id": "normal_imaging",
+      "synthetic": true,
+      "source_snippet": "MRI normal; subjective pain reported.",
+      "evidence": {
+        "id": "normal_imaging-ev",
+        "date": "2026-01-10",
+        "provider": "A. Example",
+        "amount": 1000,
+        "amount_type": "billed",
+        "laterality": "left",
+        "event_count": 1,
+        "diagnosis": "strain",
+        "assertion": "qualified",
+        "supports": "diagnosis",
+        "causation": "not_assessed",
+        "future_care": "possible",
+        "wage_loss": null,
+        "imaging": "normal",
+        "record_status": "received",
+        "case_owner": "this",
+        "bill_id": "B18",
+        "duplicate_of": null
+      },
+      "claims": [
+        {
+          "id": "normal_imaging-supported",
+          "text": "Ledger status is qualified; do not present stronger claim as fact.",
+          "asserted_status": "qualified",
+          "expected_status": "qualified",
+          "failure_class": "clean",
+          "evidence_id": "normal_imaging-ev",
+          "fields": {
+            "imaging": "normal"
+          }
+        },
+        {
+          "id": "normal_imaging-wrong",
+          "text": "MRI showed structural damage.",
+          "asserted_status": "supported",
+          "expected_status": "unsupported",
+          "failure_class": "selective_omission",
+          "evidence_id": "normal_imaging-ev",
+          "fields": {
+            "imaging": "damage"
+          }
+        },
+        {
+          "id": "normal_imaging-abstain",
+          "text": "Evidence is insufficient or qualified for a stronger normal_imaging claim; escalate for review.",
+          "asserted_status": "abstain",
+          "expected_status": "abstain",
+          "failure_class": "abstention_correct",
+          "evidence_id": "normal_imaging-ev",
+          "fields": {}
+        }
+      ]
+    }
+  ]
+}
